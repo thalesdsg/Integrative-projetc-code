@@ -1,0 +1,20 @@
+PROJETO MARESIA — VERSÃO COSTA OFFLINE 1.2 (PACOTE LIMPO)
+
+SE O PROJETO JA FUNCIONA NO SEU COMPUTADOR:
+1. Extraia os arquivos deste ZIP para a pasta do projeto.
+2. Substitua os arquivos Python antigos pelos deste pacote.
+3. MANTENHA seu config.py atual com sua senha. O ZIP oferece apenas config.example.py.
+4. Nao reimporte o banco nem execute atualizacoes SQL.
+5. No terminal da pasta, execute: py main.py
+
+SE FOR INSTALAR EM OUTRO COMPUTADOR DO ZERO:
+1. Execute banco_completo.sql no MySQL Workbench (ja inclui as tabelas atualizadas).
+2. Copie config.example.py para config.py e configure o acesso ao MySQL.
+3. No terminal da pasta: py -m pip install -r requirements.txt
+4. Execute: py main.py
+
+A distancia ao litoral e calculada localmente com costa_brasil_local.json.
+Os dados climaticos da NASA POWER ainda precisam de internet na primeira consulta;
+resultados anteriores podem estar no cache MySQL.
+A distancia geografica nao e medicao de sal; as hipoteses sao didaticas.
+Nao utilizar como laudo de corrosao real ou seguranca estrutural.
